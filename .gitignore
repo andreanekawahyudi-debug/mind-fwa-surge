@@ -1,0 +1,10 @@
+# Hasil generate MIND (berisi data site/PIC, jangan di-commit)
+output*/
+Output MIND */
+MIND*_*.xlsx
+
+# File sementara Excel / OS
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
