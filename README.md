@@ -2,7 +2,7 @@
 
 **Generator MIND (web)**: buka `index.html` di browser. Tempel daftar MIND No + DU ID CSG, pilih subcon, gudang pick-up, format (.xlsx / .pdf), lalu unduh semua file MIND dalam satu ZIP.
 
-Cara buka: klik `index.html` di repo → tombol **Download raw file** → buka file hasil unduhan di Chrome/Safari (butuh internet untuk library JSZip & jsPDF).
+Cara buka: klik `index.html` di repo → tombol **Download raw file** → buka file hasil unduhan di Chrome/Safari (semua library sudah tertanam di file, jadi bisa dipakai tanpa internet dan tanpa claude.ai).
 
 Selain itu ada juga tools Excel untuk membuat dokumen MIND (delivery note, sheet **Outbound**) dari file mentahan, plus macro untuk generate banyak file MIND sekaligus.
 
